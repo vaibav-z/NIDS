@@ -1,4 +1,7 @@
-# THIS PROJECT IS WORK UNDER PROGRESS
+> [!WARNING]
+> **Warning**
+>
+> This software is unfinished. Keep your expectations low.
 
 # NIDS — Network Intrusion Detection System
 
