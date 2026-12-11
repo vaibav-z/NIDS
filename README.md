@@ -1,6 +1,6 @@
 > [!WARNING]
 >
-> This software is unfinished. Keep your expectations low.
+> Work Under Progress.
 
 # NIDS — Network Intrusion Detection System
 
